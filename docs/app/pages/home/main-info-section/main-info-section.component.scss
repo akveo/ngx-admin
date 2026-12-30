@@ -90,9 +90,9 @@
     margin-bottom: 0;
 
     a {
-      text-decoration: none;
+      text-decoration: underline;
       font-family: nb-theme(font-main), sans-serif;
-      color: nb-theme(color-active-fg);;
+      color: nb-theme(color-link);
     }
   }
 
