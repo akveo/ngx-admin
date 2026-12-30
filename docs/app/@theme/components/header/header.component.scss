@@ -12,7 +12,6 @@
   $left-section-width: nb-theme(sidebar-width);
   $right-section-width: nb-theme(settings-col-width);
   $logo-fg: nb-theme(header-text-color);
-  $version-fg: nb-theme(text-hint-color);
   $menu-item-fg: nb-theme(color-fg-heading-light);
   $menu-item-fg-active: nb-theme(header-menu-fg-active);
   $contacts-fg: nb-theme(color-fg-heading-light);
@@ -61,7 +60,7 @@
     .version {
       font-size: 0.75rem;
       font-weight: bold;
-      color: $version-fg;
+      color: $logo-fg;
     }
   }
 

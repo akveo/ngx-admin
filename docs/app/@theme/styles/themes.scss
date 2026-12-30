@@ -41,7 +41,8 @@ $nb-themes: nb-register-theme((
 
   separator: transparent,
   color-success: #18cb90,
-  color-link: #18cb90,
+  color-link: color-success-800,
+  badge-danger-background-color: color-danger-700,
   color-bg: transparent,
   color-fg: #405571,
   color-fg-heading: #546d8d,
